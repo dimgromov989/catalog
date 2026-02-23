@@ -1,9 +1,7 @@
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
-
 hostName = "localhost"
 serverPort = 8080
-
 
 class MyServer(BaseHTTPRequestHandler):
 
