@@ -1,0 +1,161 @@
+/* Существующие стили для sidebar... */
+body {
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #212529 0%, #1a1e21 100%);
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.7);
+    padding: 10px 12px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    transition: all 0.3s;
+    font-size: 0.9rem;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.nav-link.active {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.nav-link i {
+    margin-right: 10px;
+    font-size: 1em;
+}
+
+.user-section {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    padding: 0 12px;
+}
+
+.user-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.user-wrapper:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.85rem;
+}
+
+.user-info img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+}
+
+.user-arrow {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.8rem;
+}
+
+.user-dropdown-menu {
+    width: auto !important;
+    min-width: 150px;
+    margin-left: 0 !important;
+    left: 12px !important;
+    bottom: 5px !important;
+    top: auto !important;
+    font-size: 0.8rem;
+    padding: 4px 0;
+}
+
+.user-dropdown-menu .dropdown-item {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+}
+
+.user-dropdown-menu .dropdown-item i {
+    margin-right: 8px;
+    font-size: 0.9em;
+}
+
+.user-dropdown-menu .dropdown-divider {
+    margin: 4px 0;
+}
+
+/* Стили для карточек каталога */
+.card-catalog {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: white;
+}
+
+.card-catalog:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.card-thumbnail {
+    background-color: #495057;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+}
+
+.card-catalog .card-body {
+    padding: 16px;
+}
+
+.card-catalog .card-text {
+    color: #6c757d;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.card-footer-custom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid #dee2e6;
+}
+
+.card-footer-custom .btn-group .btn {
+    padding: 4px 12px;
+    font-size: 0.85rem;
+}
+
+.card-footer-custom .btn-group .btn:first-child {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.card-footer-custom .btn-group .btn:last-child {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}

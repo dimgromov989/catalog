@@ -1,0 +1,120 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Каталог товаров</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css  " rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css  ">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-3 col-lg-2 sidebar p-3">
+                <div class="d-flex align-items-center mb-4 px-2">
+                    <i class="bi bi-bootstrap-fill fs-4 text-white me-2"></i>
+                    <h5 class="text-white mb-0" style="font-size: 1.1rem;">Меню</h5>
+                </div>
+
+                <ul class="nav flex-column">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            <i class="bi bi-house-door"></i>Главная
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-grid"></i>Категории
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-cart"></i>Заказы
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            <i class="bi bi-person"></i>Контакты
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="user-section">
+                    <div class="dropdown">
+                        <div class="user-wrapper" data-bs-toggle="dropdown" aria-expanded="false">
+                            <div class="user-info">
+                                <img src="https://via.placeholder.com/28  " alt="User">
+                                <span>Пользователь</span>
+                            </div>
+                            <i class="bi bi-chevron-down user-arrow"></i>
+                        </div>
+                        <ul class="dropdown-menu dropdown-menu-dark user-dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-person"></i>Профиль</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right"></i>Выход</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-9 col-lg-10 p-4">
+                <div class="text-center mb-5">
+                    <h1 class="display-5 fw-bold">Главная</h1>
+                    <p class="text-muted">Вы находитесь на сайте, предназначенном для продажи товаров.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card card-product h-100">
+                            <div class="card-header text-center">
+                                Товар 1
+                            </div>
+                            <div class="card-body text-center">
+                                <div class="price">$ 100</div>
+                                <p class="description">
+                                    какое-то описание<br>
+                                    товара
+                                </p>
+                                <button class="btn btn-outline-primary btn-buy">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card card-product h-100">
+                            <div class="card-header text-center">
+                                Товар 2
+                            </div>
+                            <div class="card-body text-center">
+                                <div class="price">$ 100</div>
+                                <p class="description">
+                                    какое-то описание<br>
+                                    товара
+                                </p>
+                                <button class="btn btn-outline-primary btn-buy">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card card-product h-100">
+                            <div class="card-header text-center">
+                                Товар 3
+                            </div>
+                            <div class="card-body text-center">
+                                <div class="price">$ 100</div>
+                                <p class="description">
+                                    какое-то описание<br>
+                                    товара
+                                </p>
+                                <button class="btn btn-outline-primary btn-buy">Купить</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js  "></script>
+</body>
+</html>
